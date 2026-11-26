@@ -2,7 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import DeviceList from "./components/DeviceList.jsx";
 import {initialDevices} from "./data/devices.js";
-
+import DeviceForm from "./components/DeviceForm.jsx";
 
 function App() {
     const [devices, setDevices] = useState(initialDevices);
@@ -25,6 +25,7 @@ function App() {
       </header>
 
       <p className="summary"> Number of devices: {devices.length}</p>
+      <DeviceForm />
       <DeviceList devices={devices} deleteDevice={deleteDevice} editDevice={editDevice}/>
     </main>
   )
